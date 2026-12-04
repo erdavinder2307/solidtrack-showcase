@@ -1,4 +1,16 @@
+<p align="center">
+  <img src="docs/media/banner.jpg" alt="SolidTrack: strength, cardio and nutrition tracking with an AI coach, on iPhone and Apple Watch" width="100%">
+</p>
+
 # SolidTrack
+
+<p>
+  <a href="https://apps.apple.com/app/id6751640011"><img alt="Download on the App Store" src="https://img.shields.io/badge/App_Store-Download-0D96F6?logo=apple&logoColor=white"></a>
+  <img alt="iPhone and Apple Watch" src="https://img.shields.io/badge/iPhone_%2B_Apple_Watch-000000?logo=apple&logoColor=white">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white">
+  <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&logoColor=white">
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white">
+</p>
 
 A strength, cardio and nutrition tracker for iPhone, with an Apple Watch companion and an AI coach.
 
@@ -10,6 +22,32 @@ Made by Solidev Electrosoft, a small product studio in India: https://solidevele
 ## Get the app
 
 - App Store (iPhone and Apple Watch): https://apps.apple.com/app/id6751640011
+
+## Screenshots
+
+Real screens from the iPhone app.
+
+<p align="center">
+  <img src="docs/media/screens-training.jpg" alt="Workout history, logging sets, and Focus Mode" width="100%">
+</p>
+<p align="center">
+  <img src="docs/media/screens-timer-library-nutrition.jpg" alt="Rest timer, exercise library, and AI meal logging" width="100%">
+</p>
+
+## See it in action
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/media/demo-focus-mode.gif" alt="Logging a set in Focus Mode, then the rest timer" width="260"><br>
+      <b>Focus Mode</b><br>Log a set, then the rest timer starts.
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/media/demo-meal-logging.gif" alt="Describing a meal and getting its nutrition" width="260"><br>
+      <b>AI meal logging</b><br>Describe a meal; the numbers come from the food database. (Waits sped up.)
+    </td>
+  </tr>
+</table>
 
 ## What it does
 
